@@ -55,16 +55,16 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
+| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [3. docs(readme): translate gauge illustrations to English](https://github.com/chaugiakhang193/cache-statusline/commit/3f3fa44a895794e3de18078de2abb383df34fa5d) | today |
+| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [2. feat(statusline): add quota gauges, session block and cache countdown](https://github.com/chaugiakhang193/cache-statusline/commit/d1267539073a7657da4c4a53602a8413093b2fd9) | today |
 | [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [1. feat(statusline): add desktop band, terminal status line and Codex footer](https://github.com/chaugiakhang193/cache-statusline/commit/471cd514606ba371fd309ade1fee1d45ab77beb7) | today |
 | [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [21. docs(repo): add Day 04 ack, prefetch and payment lesson](https://github.com/chaugiakhang193/ShopFlow/commit/c89420158c5b1a9de8b5cd79d20214979a7c7412) | 10 days ago |
 | [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [40. docs(comments): give the reasons in comments their own sentences](https://github.com/chaugiakhang193/go-mini-feed/commit/5d4cc6b46e39177d51f25e3ca4d7ad84e313ad4e) | 10 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [39. refactor(multicast): leave the context check of Run to the top of the loop](https://github.com/chaugiakhang193/go-mini-feed/commit/ff8f37aec720a3c01109d30ca3db2ddb01a64b7f) | 10 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [38. test(gateway): count raw lines across day directories](https://github.com/chaugiakhang193/go-mini-feed/commit/ffc026173f654408e98a1f20c23f0284259eacff) | 10 days ago |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,245** public commits
+- **1,248** public commits
 - **16** own repositories (forks excluded)
 - **5** languages — JavaScript, Go, TypeScript, Python, Java
 - **1** star earned
@@ -72,15 +72,15 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612021929" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612022314" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612021929" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612022314" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>19:29 · 2 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:14 · 2 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
