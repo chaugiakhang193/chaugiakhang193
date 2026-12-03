@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [13. feat(band): lay the band out as a workspace column and a usage grid](https://github.com/chaugiakhang193/cache-statusline/commit/aa836e3e6195243650f725eb8ed59faf9c580b09) | today |
-| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [12. feat(statusline): show the last commit beside the quota table](https://github.com/chaugiakhang193/cache-statusline/commit/0af5b2f06e689aadf3e441bb510260e367c4b3c8) | today |
-| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [11. feat(statusline): put Codex's own quota on top in its footer](https://github.com/chaugiakhang193/cache-statusline/commit/2d72d475eff43ade2045ea091daed4b624cbf2e3) | today |
-| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [10. fix(statusline): read Codex quota from the footer's live snapshot](https://github.com/chaugiakhang193/cache-statusline/commit/4c5d5e438715cef38027ea6efd074ae353db099f) | today |
-| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [9. feat(statusline): let the window names follow the pace triangle](https://github.com/chaugiakhang193/cache-statusline/commit/84e508f94c5105edf58eb018f1b9d189b308f7a7) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [31. docs(repo): add Day 06 realtime order status lesson](https://github.com/chaugiakhang193/ShopFlow/commit/48202b47bc84cf24194c7e1097024711bfa28618) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [49. fix(gateway): exit on a second interrupt and survive a failed close](https://github.com/chaugiakhang193/go-mini-feed/commit/77e5c613ad48a35a6fcdc28f8bea5c70249936f5) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [48. fix(config): reject exchange names and routing keys over 255 bytes](https://github.com/chaugiakhang193/go-mini-feed/commit/6af9ae5b047949748f68f62d004b11837f42d4a5) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [30. feat(tooling): add a realtime order demo and measurements](https://github.com/chaugiakhang193/ShopFlow/commit/8b837f6076ac4d4d45762e4538094e6a91b52c00) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [29. feat(notification): deliver order status events to user rooms](https://github.com/chaugiakhang193/ShopFlow/commit/6fb75fa747526d5e6fe5edcc0191ab08dd0edcfa) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,260** public commits
+- **1,293** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, Go, TypeScript, Python, Java
+- **5** languages — TypeScript, Go, JavaScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612031717" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612032337" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612031717" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612032337" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>17:17 · 3 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:37 · 3 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
