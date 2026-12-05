@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [58. docs: bind after the exchange exists and tidy the shutdown notes](https://github.com/chaugiakhang193/go-mini-feed/commit/9458e0f605437f0ec5d16989365d73ec707a956d) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [57. fix(labs): compare the replica stream occurrence by occurrence](https://github.com/chaugiakhang193/go-mini-feed/commit/956bad38a7eb9a36bf6d131b62fa5db11a889d12) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [56. fix(broker): reconnect when a declaration finds the connection closed](https://github.com/chaugiakhang193/go-mini-feed/commit/8ef2f117314eeace889e40fae5eda4476aa1346e) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [55. feat(labs): audit sequence numbers across the primary and replica vhosts](https://github.com/chaugiakhang193/go-mini-feed/commit/83464197ed88bafc811adc0b6555d81fbfe6b36a) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [54. feat(gateway): publish to the replica vhosts from the config](https://github.com/chaugiakhang193/go-mini-feed/commit/9bf525ed25f96cd3c2abdc59890a923cd4c311bf) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [63. docs(labs): record the backpressure and shutdown measurements](https://github.com/chaugiakhang193/go-mini-feed/commit/cba279f37b52fef5d79907768dcaadc81b9f6cbf) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [62. fix(multicast): drop and count packets when the gateway queue is full](https://github.com/chaugiakhang193/go-mini-feed/commit/d33f512663113915743c90659d52c7fbb737ceb0) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [61. feat(labs): measure packet loss behind a slow publisher and at shutdown](https://github.com/chaugiakhang193/go-mini-feed/commit/42030edba99beed42b83e3222c47fea778dee6b2) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [60. fix(gateway): settle the replica dial error and the second-signal note](https://github.com/chaugiakhang193/go-mini-feed/commit/f05564e80bd61a1f365b385c133ea4af6d12dc56) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [59. fix(broker): give up a reconnection the broker refuses](https://github.com/chaugiakhang193/go-mini-feed/commit/b8b1fad8e0fdd8939fd20aece5fee053c6e819fa) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,314** public commits
+- **1,320** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, Go, TypeScript, Python, Java
+- **5** languages — Go, JavaScript, TypeScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612060015" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612060455" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612060015" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612060455" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>00:15 · 6 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>04:55 · 6 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
