@@ -55,16 +55,16 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
+| [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [23. docs(readme): add an animated band preview](https://github.com/chaugiakhang193/cache-statusline/commit/b533ee0736c77280b6f24fc5d29285737d972c1c) | today |
 | [`cache-statusline`](https://github.com/chaugiakhang193/cache-statusline) | [22. fix: show the Codex window as full once Codex refuses a turn for quota](https://github.com/chaugiakhang193/cache-statusline/commit/39ef185d2a63891688689ca024e0d484954f2b03) | today |
 | [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [31. docs(repo): add Day 06 realtime order status lesson](https://github.com/chaugiakhang193/ShopFlow/commit/48202b47bc84cf24194c7e1097024711bfa28618) | yesterday |
 | [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [49. fix(gateway): exit on a second interrupt and survive a failed close](https://github.com/chaugiakhang193/go-mini-feed/commit/77e5c613ad48a35a6fcdc28f8bea5c70249936f5) | yesterday |
 | [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [48. fix(config): reject exchange names and routing keys over 255 bytes](https://github.com/chaugiakhang193/go-mini-feed/commit/6af9ae5b047949748f68f62d004b11837f42d4a5) | yesterday |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [30. feat(tooling): add a realtime order demo and measurements](https://github.com/chaugiakhang193/ShopFlow/commit/8b837f6076ac4d4d45762e4538094e6a91b52c00) | yesterday |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,299** public commits
+- **1,301** public commits
 - **16** own repositories (forks excluded)
 - **5** languages — JavaScript, TypeScript, Go, Python, Java
 - **1** star earned
@@ -72,15 +72,15 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612050930" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612051749" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612050930" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612051749" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>09:30 · 5 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>17:49 · 5 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
