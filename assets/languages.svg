@@ -10,7 +10,7 @@
 <text x="25" y="34" class="title">Languages</text>
 <text x="470" y="34" text-anchor="end" class="note">weighted by code size and repo count</text>
 <clipPath id="languages-bar"><rect x="25" y="50" width="445" height="10" rx="5"/></clipPath>
-<g clip-path="url(#languages-bar)"><rect x="25.00" y="50" width="200.75" height="10" fill="#3178c6"/><rect x="225.75" y="50" width="104.50" height="10" fill="#00ADD8"/><rect x="330.26" y="50" width="44.78" height="10" fill="#f1e05a"/><rect x="375.04" y="50" width="33.01" height="10" fill="#3572A5"/><rect x="408.05" y="50" width="15.98" height="10" fill="#b07219"/><rect x="424.02" y="50" width="1.14" height="10" fill="#c9d1d9"/><rect x="425.16" y="50" width="44.84" height="10" fill="#8b949e"/></g>
+<g clip-path="url(#languages-bar)"><rect x="25.00" y="50" width="200.85" height="10" fill="#3178c6"/><rect x="225.85" y="50" width="104.41" height="10" fill="#00ADD8"/><rect x="330.27" y="50" width="44.85" height="10" fill="#f1e05a"/><rect x="375.12" y="50" width="32.98" height="10" fill="#3572A5"/><rect x="408.10" y="50" width="15.96" height="10" fill="#b07219"/><rect x="424.06" y="50" width="1.14" height="10" fill="#c9d1d9"/><rect x="425.20" y="50" width="44.80" height="10" fill="#8b949e"/></g>
 <circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="label">TypeScript <tspan class="share">45.1%</tspan></text>
 <circle cx="30" cy="111" r="5" fill="#00ADD8"/><text x="41" y="115" class="label">Go <tspan class="share">23.5%</tspan></text>
 <circle cx="30" cy="136" r="5" fill="#f1e05a"/><text x="41" y="140" class="label">JavaScript <tspan class="share">10.1%</tspan></text>

@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [64. docs(repo): align the README with the free edition](https://github.com/chaugiakhang193/ShopFlow/commit/7a88272149081b1f025b346b6bf7b66dd95b616f) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [63. fix(tooling): stop started apps and handle failures in the measure scripts](https://github.com/chaugiakhang193/ShopFlow/commit/46b805e94c8a19db72050dee4b488ed339394987) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [62. fix(gateway): reset the demo page when the user or connection changes](https://github.com/chaugiakhang193/ShopFlow/commit/264b787dae874da0558a124154e8ab8135fcfb7a) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [61. fix(messaging): finish active deliveries before closing consumers](https://github.com/chaugiakhang193/ShopFlow/commit/75359bdfd0a714d1fba897859ae6acde56f74866) | today |
 | [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [63. docs(labs): record the backpressure and shutdown measurements](https://github.com/chaugiakhang193/go-mini-feed/commit/cba279f37b52fef5d79907768dcaadc81b9f6cbf) | 16 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [62. fix(multicast): drop and count packets when the gateway queue is full](https://github.com/chaugiakhang193/go-mini-feed/commit/d33f512663113915743c90659d52c7fbb737ceb0) | 16 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [61. feat(labs): measure packet loss behind a slow publisher and at shutdown](https://github.com/chaugiakhang193/go-mini-feed/commit/42030edba99beed42b83e3222c47fea778dee6b2) | 16 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [60. fix(gateway): settle the replica dial error and the second-signal note](https://github.com/chaugiakhang193/go-mini-feed/commit/f05564e80bd61a1f365b385c133ea4af6d12dc56) | 16 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [59. fix(broker): give up a reconnection the broker refuses](https://github.com/chaugiakhang193/go-mini-feed/commit/b8b1fad8e0fdd8939fd20aece5fee053c6e819fa) | 16 days ago |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,386** public commits
+- **1,391** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, Go, TypeScript, Python, Java
+- **5** languages — TypeScript, JavaScript, Go, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612221601" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612222254" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612221601" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612222254" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>16:01 · 22 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>22:54 · 22 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
