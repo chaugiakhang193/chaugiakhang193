@@ -55,16 +55,16 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [87. test(broker): repeat the stop of a consumer with messages waiting](https://github.com/chaugiakhang193/go-mini-feed/commit/c5dbdc10e3e0b0661dd95297943a93b942a2837e) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [86. feat(consumer): pass the trades on to a Redis channel](https://github.com/chaugiakhang193/go-mini-feed/commit/98f286a0d6b730693755c7e2943db7fe6a97dd9b) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [85. docs(labs): record what happens when the broker fails](https://github.com/chaugiakhang193/go-mini-feed/commit/22b7d123ab78e7257e6d9844b17799b439285dcf) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [84. feat(monitor): serve metrics and health of both programs](https://github.com/chaugiakhang193/go-mini-feed/commit/0c715708fe8c5cd086f1964233bedb98761d8667) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [83. feat(processor): subscribe again after the broker restarts](https://github.com/chaugiakhang193/go-mini-feed/commit/91f757bcdf109e27e46a370397882650661ddf3b) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [87. test(broker): repeat the stop of a consumer with messages waiting](https://github.com/chaugiakhang193/go-mini-feed/commit/c5dbdc10e3e0b0661dd95297943a93b942a2837e) | yesterday |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [86. feat(consumer): pass the trades on to a Redis channel](https://github.com/chaugiakhang193/go-mini-feed/commit/98f286a0d6b730693755c7e2943db7fe6a97dd9b) | yesterday |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [85. docs(labs): record what happens when the broker fails](https://github.com/chaugiakhang193/go-mini-feed/commit/22b7d123ab78e7257e6d9844b17799b439285dcf) | yesterday |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [84. feat(monitor): serve metrics and health of both programs](https://github.com/chaugiakhang193/go-mini-feed/commit/0c715708fe8c5cd086f1964233bedb98761d8667) | yesterday |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [83. feat(processor): subscribe again after the broker restarts](https://github.com/chaugiakhang193/go-mini-feed/commit/91f757bcdf109e27e46a370397882650661ddf3b) | yesterday |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,419** public commits
+- **1,420** public commits
 - **16** own repositories (forks excluded)
 - **5** languages — JavaScript, Go, TypeScript, Python, Java
 - **1** star earned
@@ -72,15 +72,15 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612232249" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612240258" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612232249" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612240258" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>22:49 · 23 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>02:58 · 24 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
