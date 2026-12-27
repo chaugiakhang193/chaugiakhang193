@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [109. feat(labs): publish into a memory alarm with and without confirms](https://github.com/chaugiakhang193/go-mini-feed/commit/db35b1161db4f7c556496d465cf11c936c77211e) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [108. feat(labs): count what a publisher loses when it gives up](https://github.com/chaugiakhang193/go-mini-feed/commit/8e14e78f6189cfe5e0cc48943ead05305eb2791a) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [107. feat(labs): show a consumer that reconnects without consuming again](https://github.com/chaugiakhang193/go-mini-feed/commit/18fcbe35411ea16640d45e54ed8ca58ecdd37942) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [106. docs(labs): show how to close the replica vhost for replicaaudit](https://github.com/chaugiakhang193/go-mini-feed/commit/bac71e34b5ef2104f6b0d18be7288b3752af4935) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [105. docs(labs): wait for the broker before counting after a restart](https://github.com/chaugiakhang193/go-mini-feed/commit/c50a865aa8ed29d0a7576c9a5f03fc0f8cb8748b) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [118. fix(broker): tell a cut handshake from a refused one](https://github.com/chaugiakhang193/go-mini-feed/commit/18d67a3189a0cf29afe1961c27929f71c268f1ed) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [95. fix(tooling): keep the messages of other runs when a measurement cleans up](https://github.com/chaugiakhang193/ShopFlow/commit/c09dce23320f334b3a8588d348e300c5deb8d9ef) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [117. test(broker): cover the link between the client and its TCP connection](https://github.com/chaugiakhang193/go-mini-feed/commit/29f6e4c577afccf383b78b9cdd35c140bca2c0e7) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [116. fix(refstore): stop the writer after the write in progress](https://github.com/chaugiakhang193/go-mini-feed/commit/f9e93d8cd7c5c05e6cfb65fdfb08dd038bc21368) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [115. test(refstore): cover a failed day write, a failed day read and Close](https://github.com/chaugiakhang193/go-mini-feed/commit/95c5e861697891a69a24f4698ad46b33d10c4a9c) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,457** public commits
+- **1,470** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — Go, JavaScript, TypeScript, Python, Java
+- **5** languages — Go, TypeScript, JavaScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612271555" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612272223" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612271555" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612272223" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>15:55 · 27 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>22:23 · 27 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
