@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [83. chore(infra): run the checks and e2e tests on main and pull requests](https://github.com/chaugiakhang193/ShopFlow/commit/e1f2fd7a40a7cddf95850729a91417a1938befbb) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [104. test(multicast): bound the stop time and add a data race lab](https://github.com/chaugiakhang193/go-mini-feed/commit/f7e57b2458f05a591e009e50f60a2a0cec3c45d6) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [103. feat(labs): run the backpressure lab with a listener that drops](https://github.com/chaugiakhang193/go-mini-feed/commit/cdf311e7fac97ce1deb1f873509ff21bfcbd9e90) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [102. feat(labs): show where a requeued message goes](https://github.com/chaugiakhang193/go-mini-feed/commit/502e98e8dd34ccb1b1c5aa605adf9dcf265b2d94) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [101. feat(labs): compare two ways to copy a stream to a second broker](https://github.com/chaugiakhang193/go-mini-feed/commit/8cdc9e7d00120329b3d8005117f8d93861023fbd) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [109. feat(labs): publish into a memory alarm with and without confirms](https://github.com/chaugiakhang193/go-mini-feed/commit/db35b1161db4f7c556496d465cf11c936c77211e) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [108. feat(labs): count what a publisher loses when it gives up](https://github.com/chaugiakhang193/go-mini-feed/commit/8e14e78f6189cfe5e0cc48943ead05305eb2791a) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [107. feat(labs): show a consumer that reconnects without consuming again](https://github.com/chaugiakhang193/go-mini-feed/commit/18fcbe35411ea16640d45e54ed8ca58ecdd37942) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [106. docs(labs): show how to close the replica vhost for replicaaudit](https://github.com/chaugiakhang193/go-mini-feed/commit/bac71e34b5ef2104f6b0d18be7288b3752af4935) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [105. docs(labs): wait for the broker before counting after a restart](https://github.com/chaugiakhang193/go-mini-feed/commit/c50a865aa8ed29d0a7576c9a5f03fc0f8cb8748b) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,451** public commits
+- **1,457** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, TypeScript, Go, Python, Java
+- **5** languages — Go, JavaScript, TypeScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612270644" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612271555" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612270644" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612271555" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>06:44 · 27 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>15:55 · 27 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
