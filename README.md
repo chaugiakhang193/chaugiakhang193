@@ -55,16 +55,16 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [118. fix(broker): tell a cut handshake from a refused one](https://github.com/chaugiakhang193/go-mini-feed/commit/18d67a3189a0cf29afe1961c27929f71c268f1ed) | today |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [95. fix(tooling): keep the messages of other runs when a measurement cleans up](https://github.com/chaugiakhang193/ShopFlow/commit/c09dce23320f334b3a8588d348e300c5deb8d9ef) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [117. test(broker): cover the link between the client and its TCP connection](https://github.com/chaugiakhang193/go-mini-feed/commit/29f6e4c577afccf383b78b9cdd35c140bca2c0e7) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [116. fix(refstore): stop the writer after the write in progress](https://github.com/chaugiakhang193/go-mini-feed/commit/f9e93d8cd7c5c05e6cfb65fdfb08dd038bc21368) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [118. fix(broker): tell a cut handshake from a refused one](https://github.com/chaugiakhang193/go-mini-feed/commit/18d67a3189a0cf29afe1961c27929f71c268f1ed) | yesterday |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [95. fix(tooling): keep the messages of other runs when a measurement cleans up](https://github.com/chaugiakhang193/ShopFlow/commit/c09dce23320f334b3a8588d348e300c5deb8d9ef) | yesterday |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [117. test(broker): cover the link between the client and its TCP connection](https://github.com/chaugiakhang193/go-mini-feed/commit/29f6e4c577afccf383b78b9cdd35c140bca2c0e7) | yesterday |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [116. fix(refstore): stop the writer after the write in progress](https://github.com/chaugiakhang193/go-mini-feed/commit/f9e93d8cd7c5c05e6cfb65fdfb08dd038bc21368) | yesterday |
 | [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [115. test(refstore): cover a failed day write, a failed day read and Close](https://github.com/chaugiakhang193/go-mini-feed/commit/95c5e861697891a69a24f4698ad46b33d10c4a9c) | yesterday |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,473** public commits
+- **1,474** public commits
 - **16** own repositories (forks excluded)
 - **5** languages — JavaScript, Go, TypeScript, Python, Java
 - **1** star earned
@@ -72,15 +72,15 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612281653" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612290207" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612281653" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612290207" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>16:53 · 28 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>02:07 · 29 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
