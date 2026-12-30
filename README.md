@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [118. fix(broker): tell a cut handshake from a refused one](https://github.com/chaugiakhang193/go-mini-feed/commit/18d67a3189a0cf29afe1961c27929f71c268f1ed) | 2 days ago |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [95. fix(tooling): keep the messages of other runs when a measurement cleans up](https://github.com/chaugiakhang193/ShopFlow/commit/c09dce23320f334b3a8588d348e300c5deb8d9ef) | 2 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [117. test(broker): cover the link between the client and its TCP connection](https://github.com/chaugiakhang193/go-mini-feed/commit/29f6e4c577afccf383b78b9cdd35c140bca2c0e7) | 2 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [116. fix(refstore): stop the writer after the write in progress](https://github.com/chaugiakhang193/go-mini-feed/commit/f9e93d8cd7c5c05e6cfb65fdfb08dd038bc21368) | 2 days ago |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [115. test(refstore): cover a failed day write, a failed day read and Close](https://github.com/chaugiakhang193/go-mini-feed/commit/95c5e861697891a69a24f4698ad46b33d10c4a9c) | 3 days ago |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [112. docs(repo): say what main does when a broker connection drops](https://github.com/chaugiakhang193/ShopFlow/commit/97a801ef65d184f031be36c56c92161c81e5d16f) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [111. fix(infra): keep the health check from creating the Erlang cookie](https://github.com/chaugiakhang193/ShopFlow/commit/2455d787aafae57a1dd5aa6020d9ae4ea17292f0) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [109. test(repo): give the end-to-end tests ten seconds](https://github.com/chaugiakhang193/ShopFlow/commit/a73e11235ab20acc18a1a05bb250c03fccd76eee) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [108. fix(repo): log the wait for Postgres at once and a failed read once](https://github.com/chaugiakhang193/ShopFlow/commit/01739734d1cf9dfc4234efab2e23337f1e9f8a37) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [124. fix(infra): keep the health check from creating the Erlang cookie](https://github.com/chaugiakhang193/go-mini-feed/commit/0fd9e36377c9cfa1fdf88ffd6a213881c4b74402) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,481** public commits
+- **1,498** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, Go, TypeScript, Python, Java
+- **5** languages — Go, TypeScript, JavaScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612301625" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612302311" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612301625" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612302311" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>16:25 · 30 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:11 · 30 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
