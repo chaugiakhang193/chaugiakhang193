@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [126. fix(cmd): exit with status 0 when a stop finds the broker away](https://github.com/chaugiakhang193/go-mini-feed/commit/9289cea5ba223d2d3a4f718f885e75f9bbe96432) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [125. fix(logger): write the raw log again after a full disk](https://github.com/chaugiakhang193/go-mini-feed/commit/1c06af4492426c709b19956734be798aef6f3403) | today |
 | [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [112. docs(repo): say what main does when a broker connection drops](https://github.com/chaugiakhang193/ShopFlow/commit/97a801ef65d184f031be36c56c92161c81e5d16f) | today |
 | [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [111. fix(infra): keep the health check from creating the Erlang cookie](https://github.com/chaugiakhang193/ShopFlow/commit/2455d787aafae57a1dd5aa6020d9ae4ea17292f0) | today |
 | [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [109. test(repo): give the end-to-end tests ten seconds](https://github.com/chaugiakhang193/ShopFlow/commit/a73e11235ab20acc18a1a05bb250c03fccd76eee) | today |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [108. fix(repo): log the wait for Postgres at once and a failed read once](https://github.com/chaugiakhang193/ShopFlow/commit/01739734d1cf9dfc4234efab2e23337f1e9f8a37) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [124. fix(infra): keep the health check from creating the Erlang cookie](https://github.com/chaugiakhang193/go-mini-feed/commit/0fd9e36377c9cfa1fdf88ffd6a213881c4b74402) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,498** public commits
+- **1,501** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — Go, TypeScript, JavaScript, Python, Java
+- **5** languages — Go, JavaScript, TypeScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612302311" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612310347" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612302311" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612310347" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:11 · 30 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>03:47 · 31 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
