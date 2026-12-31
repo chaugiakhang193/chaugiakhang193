@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [126. fix(cmd): exit with status 0 when a stop finds the broker away](https://github.com/chaugiakhang193/go-mini-feed/commit/9289cea5ba223d2d3a4f718f885e75f9bbe96432) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [125. fix(logger): write the raw log again after a full disk](https://github.com/chaugiakhang193/go-mini-feed/commit/1c06af4492426c709b19956734be798aef6f3403) | today |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [112. docs(repo): say what main does when a broker connection drops](https://github.com/chaugiakhang193/ShopFlow/commit/97a801ef65d184f031be36c56c92161c81e5d16f) | today |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [111. fix(infra): keep the health check from creating the Erlang cookie](https://github.com/chaugiakhang193/ShopFlow/commit/2455d787aafae57a1dd5aa6020d9ae4ea17292f0) | today |
-| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [109. test(repo): give the end-to-end tests ten seconds](https://github.com/chaugiakhang193/ShopFlow/commit/a73e11235ab20acc18a1a05bb250c03fccd76eee) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [132. feat(processor): load every record from Redis at the start](https://github.com/chaugiakhang193/go-mini-feed/commit/d0177be667bdc14a472d5fcedc6e5c9805a0548a) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [131. fix(processor): wait for Redis before receiving messages](https://github.com/chaugiakhang193/go-mini-feed/commit/f076ff194a0d58fb18cdd8920a20e18a48573834) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [130. docs(readme): say that a stalled Redis can publish a trade twice](https://github.com/chaugiakhang193/go-mini-feed/commit/fadb33a260511b5815c4f30299164230fa031fc9) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [129. fix(infra): remove the anonymous volumes with make down](https://github.com/chaugiakhang193/go-mini-feed/commit/54a1f49100043172003b8c3297356740716ae727) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [128. fix(cmd): refuse an argument that is not a flag](https://github.com/chaugiakhang193/go-mini-feed/commit/07e667fbef8f1f7a8cc9e5ec7d573ac4095a203f) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,503** public commits
+- **1,510** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, Go, TypeScript, Python, Java
+- **5** languages — Go, JavaScript, TypeScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202612311630" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202612312328" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202612311630" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202612312328" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>16:30 · 31 Dec 2026</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:28 · 31 Dec 2026</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
