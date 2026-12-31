@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-labelledby="languages-title">
-<title id="languages-title">Language share: TypeScript 43.7%, Go 26.1%, JavaScript 9.8%, Python 7.1%, Java 3.4%, Mako 0.2%, Other 9.7%</title>
+<title id="languages-title">Language share: TypeScript 43.5%, Go 26.3%, JavaScript 9.7%, Python 7.1%, Java 3.4%, Mako 0.2%, Other 9.7%</title>
 <style>
 .title{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#FEFEFE}
 .note{font:400 11px 'Segoe UI',Ubuntu,sans-serif;fill:#9E9E9E}
@@ -10,10 +10,10 @@
 <text x="25" y="34" class="title">Languages</text>
 <text x="470" y="34" text-anchor="end" class="note">weighted by code size and repo count</text>
 <clipPath id="languages-bar"><rect x="25" y="50" width="445" height="10" rx="5"/></clipPath>
-<g clip-path="url(#languages-bar)"><rect x="25.00" y="50" width="194.26" height="10" fill="#3178c6"/><rect x="219.26" y="50" width="116.06" height="10" fill="#00ADD8"/><rect x="335.32" y="50" width="43.46" height="10" fill="#f1e05a"/><rect x="378.77" y="50" width="31.64" height="10" fill="#3572A5"/><rect x="410.41" y="50" width="15.31" height="10" fill="#b07219"/><rect x="425.73" y="50" width="1.09" height="10" fill="#c9d1d9"/><rect x="426.82" y="50" width="43.18" height="10" fill="#8b949e"/></g>
-<circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="label">TypeScript <tspan class="share">43.7%</tspan></text>
-<circle cx="30" cy="111" r="5" fill="#00ADD8"/><text x="41" y="115" class="label">Go <tspan class="share">26.1%</tspan></text>
-<circle cx="30" cy="136" r="5" fill="#f1e05a"/><text x="41" y="140" class="label">JavaScript <tspan class="share">9.8%</tspan></text>
+<g clip-path="url(#languages-bar)"><rect x="25.00" y="50" width="193.79" height="10" fill="#3178c6"/><rect x="218.79" y="50" width="116.84" height="10" fill="#00ADD8"/><rect x="335.63" y="50" width="43.35" height="10" fill="#f1e05a"/><rect x="378.98" y="50" width="31.57" height="10" fill="#3572A5"/><rect x="410.55" y="50" width="15.28" height="10" fill="#b07219"/><rect x="425.82" y="50" width="1.09" height="10" fill="#c9d1d9"/><rect x="426.92" y="50" width="43.08" height="10" fill="#8b949e"/></g>
+<circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="label">TypeScript <tspan class="share">43.5%</tspan></text>
+<circle cx="30" cy="111" r="5" fill="#00ADD8"/><text x="41" y="115" class="label">Go <tspan class="share">26.3%</tspan></text>
+<circle cx="30" cy="136" r="5" fill="#f1e05a"/><text x="41" y="140" class="label">JavaScript <tspan class="share">9.7%</tspan></text>
 <circle cx="30" cy="161" r="5" fill="#3572A5"/><text x="41" y="165" class="label">Python <tspan class="share">7.1%</tspan></text>
 <circle cx="252.5" cy="86" r="5" fill="#b07219"/><text x="263.5" y="90" class="label">Java <tspan class="share">3.4%</tspan></text>
 <circle cx="252.5" cy="111" r="5" fill="#c9d1d9"/><text x="263.5" y="115" class="label">Mako <tspan class="share">0.2%</tspan></text>
