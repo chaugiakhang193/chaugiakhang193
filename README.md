@@ -64,23 +64,23 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,522** public commits
+- **1,523** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — TypeScript, Go, JavaScript, Python, Java
+- **5** languages — JavaScript, TypeScript, Go, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202701012344" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202701020421" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202701012344" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202701020421" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:44 · 1 Jan 2027</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>04:21 · 2 Jan 2027</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
