@@ -55,32 +55,32 @@ FALLBACK when skillicons.dev is down: delete the <table> above and uncomment thi
 <!--START_SECTION:activity-->
 | Repo | Commit | When |
 | :--- | :--- | ---: |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [132. feat(processor): load every record from Redis at the start](https://github.com/chaugiakhang193/go-mini-feed/commit/d0177be667bdc14a472d5fcedc6e5c9805a0548a) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [131. fix(processor): wait for Redis before receiving messages](https://github.com/chaugiakhang193/go-mini-feed/commit/f076ff194a0d58fb18cdd8920a20e18a48573834) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [130. docs(readme): say that a stalled Redis can publish a trade twice](https://github.com/chaugiakhang193/go-mini-feed/commit/fadb33a260511b5815c4f30299164230fa031fc9) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [129. fix(infra): remove the anonymous volumes with make down](https://github.com/chaugiakhang193/go-mini-feed/commit/54a1f49100043172003b8c3297356740716ae727) | today |
-| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [128. fix(cmd): refuse an argument that is not a flag](https://github.com/chaugiakhang193/go-mini-feed/commit/07e667fbef8f1f7a8cc9e5ec7d573ac4095a203f) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [118. fix(common): log why no address of localhost answers](https://github.com/chaugiakhang193/ShopFlow/commit/d3b9e06abb278e188966c376310ba96156923040) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [117. test(common): wait longer for the first failed attempt](https://github.com/chaugiakhang193/ShopFlow/commit/9b78069b44805431d246dbadd5b568c3f95ae4b4) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [116. chore(repo): update vite to 8.3.8](https://github.com/chaugiakhang193/ShopFlow/commit/ce7157d8d2764b925a0d691ab0dce331124756c8) | today |
+| [`ShopFlow`](https://github.com/chaugiakhang193/ShopFlow) | [115. fix(repo): update Nest to 12.5.1](https://github.com/chaugiakhang193/ShopFlow/commit/35b4f0281a5c2d502d1f87a717dcac03419d91e2) | today |
+| [`go-mini-feed`](https://github.com/chaugiakhang193/go-mini-feed) | [136. docs(readme): name the Redis commands the load needs](https://github.com/chaugiakhang193/go-mini-feed/commit/422456208d9ad8f794e8a63a0d4b743a90405157) | today |
 <!--END_SECTION:activity-->
 
 ## By the numbers
 <!--START_SECTION:stats-->
-- **1,513** public commits
+- **1,522** public commits
 - **16** own repositories (forks excluded)
-- **5** languages — JavaScript, Go, TypeScript, Python, Java
+- **5** languages — TypeScript, Go, JavaScript, Python, Java
 - **1** star earned
 <!--END_SECTION:stats-->
 
 <p align="center">
 <!--START_SECTION:streak-->
-<img src="./assets/streak.svg?v=202701011652" alt="GitHub streak" width="420" />
+<img src="./assets/streak.svg?v=202701012344" alt="GitHub streak" width="420" />
 <!--END_SECTION:streak-->
 <!--START_SECTION:languages-->
-<img src="./assets/languages.svg?v=202701011652" alt="Language share across my repositories" width="420" />
+<img src="./assets/languages.svg?v=202701012344" alt="Language share across my repositories" width="420" />
 <!--END_SECTION:languages-->
 </p>
 
 ---
 
 <!--START_SECTION:stamp-->
-<sub>🤖 Auto-updated by GitHub Actions — data as of <b>16:52 · 1 Jan 2027</b> (Vietnam time, UTC+7).</sub>
+<sub>🤖 Auto-updated by GitHub Actions — data as of <b>23:44 · 1 Jan 2027</b> (Vietnam time, UTC+7).</sub>
 <!--END_SECTION:stamp-->
